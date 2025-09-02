@@ -1,0 +1,10 @@
+{
+  "tagline": "Sparse DBM (≈30k params) trained with an Ising sampler + CD reaches 90% on MNIST, matching dense baselines with ~100× fewer parameters.",
+  "point1": "Hybrid loop: FPGA p-computer for fast Gibbs sampling; CPU for gradients/updates.",
+  "point2": "Hardware-aware sparse graphs (Pegasus/Zephyr) enable safe parallel updates.",
+  "point3": "DBM generates images via label clamping and β-annealing; RBM fails to generate."
+}
+
+
+
+

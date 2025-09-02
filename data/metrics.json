@@ -1,0 +1,12 @@
+{
+  "dbm_mnist_acc": 90,
+  "rbm_mnist_acc": 90,
+  "dbm_params": 30404,
+  "rbm_params": 3252224,
+  "flips_per_sec_billion": 64,
+  "cd_n": 10000000
+}
+
+
+
+

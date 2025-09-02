@@ -1,0 +1,12 @@
+{
+  "images": [
+    "/static/samples/mnist_0.png",
+    "/static/samples/mnist_7.png",
+    "/static/samples/fmnist_trouser.png",
+    "/static/samples/fmnist_pullover.png"
+  ]
+}
+
+
+
+
